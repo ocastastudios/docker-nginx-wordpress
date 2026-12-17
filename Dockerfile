@@ -1,5 +1,5 @@
 FROM composer:2 AS composer
-FROM php:8.4.28-fpm-alpine3.23
+FROM php:8.4.29-fpm-alpine3.24
 LABEL Maintainer="Ocasta" \
   Description="Nginx PHP8.4 Wordpress Bedrock"
 
